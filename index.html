@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Props — Real Estate Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">Props</a>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="properties.html" class="nav-link">Properties</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-home">
+    <div class="hero-content">
+      <h1 class="hero-title">Find a Perfect Dream House</h1>
+      <form class="search-form" action="properties.html">
+        <input type="text" class="search-input" placeholder="Town or postcode, e.g. Marlow Bay">
+        <button type="submit" class="btn-pink">Search</button>
+      </form>
+      <p class="hero-desc">Browse homes for sale in Marlow Bay, Westbrook and Fernhill, backed by local agents who answer the phone.</p>
+      <a href="properties.html" class="hero-link">View properties &rarr;</a>
+    </div>
+  </section>
+
+  <section class="quick-features">
+    <div class="container">
+      <div class="features-grid">
+        <a href="properties.html" class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M3 10.5L12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10.5z"/>
+            </svg>
+          </div>
+          <h3>New listings</h3>
+        </a>
+        <a href="contact.html" class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="4" y="2" width="16" height="20" rx="2"/>
+              <path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/>
+            </svg>
+          </div>
+          <h3>Talk to an agent</h3>
+        </a>
+        <a href="properties.html" class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/>
+              <path d="M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/>
+            </svg>
+          </div>
+          <h3>Apartments</h3>
+        </a>
+        <a href="properties.html" class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M2 10l10-7 10 7v11H2V10z"/>
+              <path d="M7 21v-8h10v8M7 16h10"/>
+            </svg>
+          </div>
+          <h3>Family homes</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Popular Properties</h2>
+        <a href="properties.html" class="btn-pink">View all properties</a>
+      </div>
+
+      <div class="properties-grid">
+        <article class="property-card">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Harborview Apartment" class="property-img">
+          <div class="property-body">
+            <div class="property-price">$415,000</div>
+            <p class="property-address">Flat 6, 22 Quay Street</p>
+            <h3 class="property-city">Harborview</h3>
+            <div class="property-meta">
+              <span>2 beds</span>
+              <span>1 bath</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="property-card">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80" alt="Marlow Bay Villa" class="property-img">
+          <div class="property-body">
+            <div class="property-price">$1,950,000</div>
+            <p class="property-address">3 Saltmarsh Drive</p>
+            <h3 class="property-city">Marlow Bay</h3>
+            <div class="property-meta">
+              <span>4 beds</span>
+              <span>3 baths</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="property-card">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Westbrook Flat" class="property-img">
+          <div class="property-body">
+            <div class="property-price">$389,000</div>
+            <p class="property-address">Flat 12, 40 Linden Gardens</p>
+            <h3 class="property-city">Westbrook</h3>
+            <div class="property-meta">
+              <span>1 bed</span>
+              <span>1 bath</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="slider-controls">
+        <button class="slider-btn">Prev</button>
+        <div class="slider-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <button class="slider-btn">Next</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Testimonials</h2>
+        <div>
+          <button class="slider-btn">Prev</button>
+          <button class="slider-btn">Next</button>
+        </div>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="avatar-initials">SO</div>
+          <h3 class="testimonial-name">Samuel Ortiz</h3>
+          <p class="testimonial-quote">“Tomas priced our flat honestly, staged two viewings in one weekend and kept us updated by phone. It sold above the asking price.”</p>
+          <span class="testimonial-role">Home seller</span>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="avatar-initials">IV</div>
+          <h3 class="testimonial-name">Ines Valdis</h3>
+          <p class="testimonial-quote">“Hannah handles referencing, the contract and repairs, so I only see a monthly statement. Two years in, I have not had an empty month.”</p>
+          <span class="testimonial-role">Landlord</span>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="avatar-initials">MO</div>
+          <h3 class="testimonial-name">Marcus Oyelaran</h3>
+          <p class="testimonial-quote">“Everything was explained in plain words: surveys, mortgage steps, who pays what. I always knew what would happen next.”</p>
+          <span class="testimonial-role">First-time buyer</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding honest-advice">
+    <div class="container">
+      <div class="section-header-center">
+        <h2 class="section-title">Local Agents, Honest Advice</h2>
+        <p class="section-subtitle">Local agents who answer the phone, show every home themselves and explain each step in plain words.</p>
+      </div>
+
+      <div class="advice-layout">
+        <div class="advice-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" alt="Modern Winter House">
+        </div>
+
+        <div class="advice-list">
+          <div class="advice-item">
+            <div class="advice-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              </svg>
+            </div>
+            <div class="advice-text">
+              <h4>Quality Properties</h4>
+              <p>Every listing is visited, measured and photographed by one of our agents before it goes online.</p>
+            </div>
+          </div>
+
+          <div class="advice-item">
+            <div class="advice-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+            </div>
+            <div class="advice-text">
+              <h4>Top Rated Agents</h4>
+              <p>Our agents live and work in the neighbourhoods they sell, and reply to enquiries the same day.</p>
+            </div>
+          </div>
+
+          <div class="advice-item">
+            <div class="advice-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <div class="advice-text">
+              <h4>Easy and Safe</h4>
+              <p>Viewings, offers and paperwork are handled in one place, with clear fees agreed up front.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h3>1,397</h3>
+          <p>Homes sold</p>
+        </div>
+        <div class="stat-item">
+          <h3>619</h3>
+          <p>Rentals managed</p>
+        </div>
+        <div class="stat-item">
+          <h3>14</h3>
+          <p>Neighbourhoods covered</p>
+        </div>
+        <div class="stat-item">
+          <h3>24</h3>
+          <p>Local agents</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding agents-section">
+    <div class="container">
+      <div class="section-header-center">
+        <h2 class="section-title">Meet The Agents</h2>
+        <p class="section-subtitle">Three agents and one valuer, all based in the towns they work in.</p>
+      </div>
+
+      <div class="agents-grid">
+        <div class="agent-card">
+          <div class="agent-avatar">EM</div>
+          <h3 class="agent-name">Elena Marsh</h3>
+          <p class="agent-role">Principal agent</p>
+          <p class="agent-bio">Elena has sold homes in Marlow Bay for twelve years and still walks every property herself before it is listed.</p>
+        </div>
+
+        <div class="agent-card">
+          <div class="agent-avatar">TR</div>
+          <h3 class="agent-name">Tomas Reyes</h3>
+          <p class="agent-role">Sales agent</p>
+          <p class="agent-bio">Tomas matches buyers with the right streets and runs viewings in the evenings and at weekends.</p>
+        </div>
+
+        <div class="agent-card">
+          <div class="agent-avatar">HB</div>
+          <h3 class="agent-name">Hannah Bell</h3>
+          <p class="agent-role">Lettings agent</p>
+          <p class="agent-bio">Hannah looks after landlords and tenants, from referencing and contracts to repairs and renewals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Join our team of local agents</h2>
+      <a href="contact.html" class="btn-pink">Apply to join the team</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>21 Harbour Lane, Marlow Bay</li>
+            <li><a href="tel:+15553106142">+1 (555) 310-6142</a></li>
+            <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="properties.html">Properties</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Follow Us</h4>
+          <div class="social-icons">
+            <a href="#" class="social-link">IG</a>
+            <a href="#" class="social-link">X</a>
+            <a href="#" class="social-link">FB</a>
+            <a href="#" class="social-link">IN</a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        Copyright &copy;2026 All rights reserved | This template is made with <span>&hearts;</span> by Colorlib
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
